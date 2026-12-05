@@ -20,6 +20,9 @@ label{color:var(--muted);font-size:13px}
 input,select,textarea,button{border:1px solid var(--field-border);border-radius:.375rem;
 background:var(--bg);color:var(--fg);font:inherit}
 input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+select:not([multiple],[size]){appearance:none;padding-right:2.25rem;
+background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+background-position:right 17px center,right 12px center;background-size:5px 5px;background-repeat:no-repeat}
 ::placeholder{color:var(--muted);opacity:1}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 button{cursor:pointer;border-color:var(--accent-strong);background:var(--accent-strong);color:#fff;font-weight:600}
