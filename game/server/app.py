@@ -63,7 +63,13 @@ if MINT_LIMIT < 1:
 # A browser always sends Origin on a WebSocket handshake, so this stops another site's page from
 # opening matches in its visitors' browsers. It stops nothing else: a script sets any Origin it
 # likes, or none, which is why a missing one is let through and the mint limit stays the brake.
-ALLOWED_ORIGINS = {"https://www.szawel.com", "https://szawel.com", "https://play.szawel.com"}
+ALLOWED_ORIGINS = {
+    "https://solarden.dev",
+    "https://www.solarden.dev",
+    "https://szawel.com",
+    "https://www.szawel.com",
+    "https://play.szawel.com",
+}
 LOCAL_ORIGIN = re.compile(r"http://(localhost|127\.0\.0\.1)(:\d+)?")
 
 

@@ -1,6 +1,6 @@
-# szawel.com
+# solarden.dev
 
-The landing page at [www.szawel.com](https://www.szawel.com), and the game widget on it: a small
+The landing page at [solarden.dev](https://solarden.dev), and the game widget on it: a small
 area-control game whose real subject is the server behind it.
 
 The browser holds no rules. Every click is a command sent over a WebSocket, decided on the server,

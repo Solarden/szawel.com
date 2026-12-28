@@ -23,7 +23,7 @@ from demo.target import seed
 from demo.target.agreement import MATCH_TOL_MM, agreement
 
 BASE = "/demo/target-analyzer"
-CASE_STUDY = "https://www.szawel.com/work/target-analyzer.html"
+CASE_STUDY = "https://solarden.dev/work/target-analyzer.html"
 CONFS = (0.05, 0.10, 0.15, 0.25, 0.40)
 CONF_DEFAULT = 0.10
 TOL_PX = MATCH_TOL_MM / seed.MM_PER_PX

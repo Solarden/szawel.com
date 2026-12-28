@@ -1,7 +1,7 @@
 [project]
 name = "szawel-game"
 version = "0.1.0"
-description = "Server-authoritative area-control game widget for szawel.com"
+description = "Server-authoritative area-control game widget for solarden.dev"
 requires-python = ">=3.13"
 # Empty on purpose: the rules core is pure stdlib — no I/O, no framework, no clock.
 dependencies = []
