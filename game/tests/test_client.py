@@ -25,7 +25,7 @@ SCANNED = [
 ]
 
 # The game's backend, and the site's own origin: og: tags must be absolute to be previewed.
-OWN_HOSTS = {"play.szawel.com", "www.szawel.com"}
+OWN_HOSTS = {"play.szawel.com", "solarden.dev"}
 
 # An <a> points wherever the page likes and fetches nothing, so its opening tags come out
 # before the scan.

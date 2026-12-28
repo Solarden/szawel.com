@@ -22,7 +22,7 @@ from fastapi.staticfiles import StaticFiles
 from demo.yoman import seed
 
 BASE = "/demo/yoman"
-CASE_STUDY = "https://www.szawel.com/work/yoman.html"
+CASE_STUDY = "https://solarden.dev/work/yoman.html"
 LIMIT_DEFAULT, LIMIT_MAX = 50, 500
 STATUSES = ("", "ok", "error", "push")
 SEVERITIES = ("", "open", "alarm", "action", "clear")

@@ -972,7 +972,14 @@ def test_a_limit_below_one_is_refused_at_import_rather_than_silently_applied(
 
 @pytest.mark.parametrize(
     "origin",
-    [None, "https://www.szawel.com", "https://play.szawel.com", "http://localhost:8811"],
+    [
+        None,
+        "https://solarden.dev",
+        "https://www.solarden.dev",
+        "https://www.szawel.com",
+        "https://play.szawel.com",
+        "http://localhost:8811",
+    ],
 )
 def test_the_site_its_box_and_a_local_preview_may_open_a_match(client, origin):
     headers = {"origin": origin} if origin else {}
@@ -987,8 +994,8 @@ def test_the_site_its_box_and_a_local_preview_may_open_a_match(client, origin):
     "origin",
     [
         "https://evil.example",
-        "https://www.szawel.com.evil.example",
-        "http://www.szawel.com",
+        "https://solarden.dev.evil.example",
+        "http://solarden.dev",
         "null",
     ],
 )
