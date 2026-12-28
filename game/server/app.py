@@ -66,6 +66,7 @@ if MINT_LIMIT < 1:
 ALLOWED_ORIGINS = {
     "https://solarden.dev",
     "https://www.solarden.dev",
+    "https://play.solarden.dev",
     "https://szawel.com",
     "https://www.szawel.com",
     "https://play.szawel.com",
