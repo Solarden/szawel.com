@@ -976,6 +976,7 @@ def test_a_limit_below_one_is_refused_at_import_rather_than_silently_applied(
         None,
         "https://solarden.dev",
         "https://www.solarden.dev",
+        "https://play.solarden.dev",
         "https://www.szawel.com",
         "https://play.szawel.com",
         "http://localhost:8811",

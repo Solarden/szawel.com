@@ -25,7 +25,7 @@ SCANNED = [
 ]
 
 # The game's backend, and the site's own origin: og: tags must be absolute to be previewed.
-OWN_HOSTS = {"play.szawel.com", "solarden.dev"}
+OWN_HOSTS = {"play.solarden.dev", "solarden.dev"}
 
 # An <a> points wherever the page likes and fetches nothing, so its opening tags come out
 # before the scan.
@@ -135,7 +135,7 @@ def test_the_apex_points_the_socket_at_the_box():
     apex = (GAME.parent / "index.html").read_text()
     configured = re.findall(r'data-endpoint="([^"]+)"', apex)
 
-    assert [urlparse(url).hostname for url in configured] == ["play.szawel.com"]
+    assert [urlparse(url).hostname for url in configured] == ["play.solarden.dev"]
 
     # The harness is served by the process it talks to, so it stays on the relative fallback.
     # The apex taking that branch dials Pages: fine in review, dead on the live page.
